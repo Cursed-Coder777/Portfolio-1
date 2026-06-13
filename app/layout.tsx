@@ -28,7 +28,7 @@
 import type { Metadata } from "next";
 import { Poppins as FontSans } from "next/font/google";
 import "@/app/styles/globals.css";
-
+import { Analytics } from "@vercel/analytics/next"
 const fontSans = FontSans({
   subsets: ["latin"],
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
@@ -52,7 +52,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={fontSans.variable}>{children}</body>
+     
+      <body className={fontSans.variable}>{children}
+         <Analytics />
+      </body>
     </html>
   );
 }

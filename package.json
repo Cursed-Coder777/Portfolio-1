@@ -1,9 +1,9 @@
 {
-  "name": "threejs",
+  "name": "portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "pnpm run build;next dev --turbo",
+    "dev": "next dev --turbo",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -13,13 +13,19 @@
     "@jdion/tilt-react": "^1.0.0",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0",
+    "component-labs": "^1.2.0",
     "emailjs": "^4.0.3",
     "framer-motion": "^11.18.2",
     "gsap": "^3.15.0",
+    "lucide-react": "^1.14.0",
     "maath": "^0.10.8",
+    "motion": "^12.38.0",
     "next": "16.2.4",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
+    "react-icons": "^5.6.0",
     "react-tilt": "^1.0.2",
     "react-vertical-timeline-component": "^4.0.0",
     "three": "^0.184.0"

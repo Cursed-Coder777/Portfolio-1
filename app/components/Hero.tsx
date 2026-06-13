@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import React from "react";
 import { ComputersCanvas } from "./canvas";
 import { useTypewriter } from "@/app/hooks/useTypeWriter";
+// import { EncryptedText } from "component-labs";
+
 
 const Hero = () => {
   const { displayText: nameText } = useTypewriter({
@@ -31,6 +33,9 @@ const Hero = () => {
           <h1 className="heroHeadText text-white">
             Hi, I&apos;m{" "}
             <span className="text-[#915EFF]">{nameText}</span>
+         
+            {/* <EncryptedText text="Cursed Coder" duration={3000} />; */}
+        
           </h1>
           <p className="heroSubText mt-2">{roleText}</p>
         </div>

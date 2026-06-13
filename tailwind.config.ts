@@ -6,6 +6,7 @@ const config: Config = {
 		"./pages/**/*.{js,ts,jsx,tsx,mdx}",
 		"./components/**/*.{js,ts,jsx,tsx,mdx}",
 		"./app/**/*.{js,ts,jsx,tsx,mdx}",
+		 "./node_modules/component-labs/dist/**/*.{js,mjs}"
 	],
 	theme: {
 		extend: {

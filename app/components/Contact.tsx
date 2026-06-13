@@ -33,7 +33,7 @@ const Contact = () => {
 				"template_jjegxdr",
 				{
 					from_name: form.name,
-					to_name: "Muhammad Ansab",
+					to_name: "Cursed Coder",
 					from_email: form.email,
 					to_email: "cursedcoder812@gmail.com",
 					message: form.message,
@@ -124,3 +124,4 @@ const Contact = () => {
 };
 
 export default SectionWrapper(Contact, "contact");
+

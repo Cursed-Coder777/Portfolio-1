@@ -7,6 +7,7 @@ import { Tilt } from "react-tilt";
 import { projects } from "../constants";
 import { fadeIn, textVariant } from "../utils/motion";
 import { SectionWrapper } from "./HigherOrderComponents";
+// import { EncryptedText } from 'component-labs';
 
 type ProjectCardProps = {
 	index: number;
@@ -108,6 +109,7 @@ const Works = () => {
 				<motion.div    variants={textVariant()}>
 				<p id='works'  className="sectionSubText">My work</p>
 				<h2 className="sectionHeadText">Projects</h2>
+				
 			</motion.div>
 
 			</div>

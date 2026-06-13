@@ -184,141 +184,145 @@ const projects :{
 	platform: "Netlify" | "Vercel" | "Figma" | "Wordpress" | "Web"
 }[] = [
 	{
-		name: "A.V.M Auto Portfolio (Dummy Data)",
+		name: "Cozy Cafes",
 		description:
-			"A Designed and developed a visually appealing and user-friendly portfolio website using WordPress.",
+			"A 3D interactive experience featuring two stylized cafe scenes side-by-side with a split-screen slider. Built with Three.js WebGPU, custom TSL compositor effects, day/night toggle, and GSAP animations.",
 		tags: [
 			{
-				name: "wordpress",
+				name: "three.js",
 				color: "blue-text-gradient",
 			},
 			{
-				name: "google-translate",
+				name: "webgpu",
 				color: "green-text-gradient",
 			},
-		],
-		image: "/projectimg/avm.webp",
-		platform: "Wordpress",
-		deploy_link: "",
-	},
-	{
-		name: "Sparkbright Engineering Portfolio (Dummy Data)",
-		description:
-			" Designed and developed a visually appealing and user-friendly portfolio website using Next.JS.",
-		tags: [
 			{
-				name: "next",
-				color: "red-text-gradient",
-			},
-			{
-				name: "Next UI",
+				name: "gsap",
 				color: "orange-text-gradient",
 			},
-			{
-				name: "tailwind",
-				color: "blue-text-gradient",
-			},
 		],
-		image: "/projectimg/sparkbright.png",
-		source_code_link: "https://github.com/",
-		platform: "Web",
-		deploy_link: "",
-	},
-	{
-		name: "HooBank (Dummy Data)",
-		description:
-			"A responsive Bank HomePage showcasing different features such as various payment gateways integration, easy money transfer, advanced security, etc. It has a beautiful interface made using Tailwind CSS and React",
-		tags: [
-			{
-				name: "next",
-				color: "green-text-gradient",
-			},
-			{
-				name: "tailwind",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/hoobank.webp",
-		source_code_link: "https://github.com/",
+		image: "/projectimg/Cozy Cafes.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/Cozy-Cafes",
 		platform: "Vercel",
-		deploy_link: "",
+		deploy_link: "https://cozy-cafes.vercel.app/",
 	},
 	{
-		name: "MERN Dashboard (Dummy Data)",
+		name: "Cocktails",
 		description:
-			" Designed and developed a visually appealing and user-friendly Data Analytics Dashboard using MERN",
+			"A premium UI clone of a high-end cocktail website with cinematic GSAP ScrollTrigger animations, video scrub synchronization, and a refined Tailwind CSS interface built with React.",
 		tags: [
 			{
 				name: "react",
 				color: "blue-text-gradient",
 			},
 			{
-				name: "materialui",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "MongoDB",
+				name: "gsap",
 				color: "green-text-gradient",
 			},
 			{
-				name: "Express",
+				name: "tailwind",
+				color: "orange-text-gradient",
+			},
+		],
+		image: "/projectimg/Cocktails.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/Cocktails",
+		platform: "Vercel",
+		deploy_link: "https://cocktails-ui-two.vercel.app/",
+	},
+	{
+		name: "Fizzi",
+		description:
+			"An interactive 3D marketing landing page for the Fizzi soda brand featuring React Three Fiber View Portals, GSAP scroll-triggered animations, and headless Prismic CMS integration.",
+		tags: [
+			{
+				name: "next.js",
+				color: "blue-text-gradient",
+			},
+			{
+				name: "three.js",
+				color: "green-text-gradient",
+			},
+			
+		],
+		image: "/projectimg/Fizzi.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/fizzi",
+		platform: "Vercel",
+		deploy_link: "https://fizzi-phi-eight.vercel.app/",
+	},
+	{
+		name: "Nimbus Keyboards",
+		description:
+			"An e-commerce marketing site for Nimbus mechanical keyboards with interactive 3D product displays, real-time color customization, a switch playground, and Prismic CMS content management.",
+		tags: [
+			{
+				name: "next.js",
+				color: "blue-text-gradient",
+			},
+			{
+				name: "three.js",
+				color: "green-text-gradient",
+			},
+			
+			{
+				name: "tailwind",
 				color: "pink-text-gradient",
 			},
 		],
-		image: "/projectimg/mern.png",
-		source_code_link: "https://github.com/",
-		platform: "Web",
-		deploy_link: "",
-	},
-	{
-		name: "Metaverse Web 3.0 (Dummy Data)",
-		description:
-			"A Modern UI/UX Landing Page using Framer Motion and TailwindCSS with a feel and looks of Web 3.0",
-		tags: [
-			{
-				name: "react",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "tailwind",
-				color: "green-text-gradient",
-			},
-			{
-				name: "framer-motion",
-				color: "orange-text-gradient",
-			},
-		],
-		image: "/projectimg/metaverse.png",
-		source_code_link: "https://github.com/",
+		image: "/projectimg/Nimbus Keyboards.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/Nimbus-Keyboards",
 		platform: "Vercel",
 		deploy_link: "",
 	},
 	{
-		name: "Issue Tracker (Dummy Data)",
+		name: "Suburbia",
 		description:
-			"A Next.JS Full Stack Issue Tracker made using Next.Js, ShadCN UI, Prisma, mySQL with latest features like Next.JS Server Components, and Serverless features.",
+			"A skateboarding brand website with a 3D skateboard customizer, Matter.js physics-powered footer, interactive hero with GSAP animations, and Prismic CMS for headless content.",
 		tags: [
 			{
-				name: "next",
+				name: "next.js",
 				color: "blue-text-gradient",
 			},
 			{
-				name: "tailwind",
+				name: "three.js",
 				color: "green-text-gradient",
 			},
 			{
-				name: "shadCN",
+				name: "matter.js",
+				color: "orange-text-gradient",
+			},
+		
+		],
+		image: "/projectimg/Suburbia.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/suburbia",
+		platform: "Vercel",
+		deploy_link: "https://suburbia-mocha.vercel.app/",
+	},
+	{
+		name: "X Clone",
+		description:
+			"A full-stack social media platform clone of X (Twitter) built with the T3 Stack — featuring posts, likes, bookmarks, real-time DMs, notifications, infinite scrolling feed, and NextAuth authentication.",
+		tags: [
+			{
+				name: "next.js",
+				color: "blue-text-gradient",
+			},
+			{
+				name: "trpc",
+				color: "green-text-gradient",
+			},
+			{
+				name: "prisma",
 				color: "orange-text-gradient",
 			},
 			{
-				name: "mySQL",
-				color: "green-text-gradient",
+				name: "nextauth",
+				color: "pink-text-gradient",
 			},
 		],
-		image: "/projectimg/issuetracker.png",
-		source_code_link: "https://github.com/",
+		image: "/projectimg/x.png",
+		// source_code_link: "https://github.com/Cursed-Coder777/X",
 		platform: "Vercel",
-		deploy_link: "",
+		deploy_link: "https://x-pi-inky.vercel.app/",
 	},
 ];
 
